@@ -3,12 +3,8 @@ Welcome to the DUO wiki!
 ### 팀명
 > duo
 
-***
-
 ### 팀원
 > 김우승, 정윤성
-
-***
 
 ### 프로젝트 목표
 > 게시판은 기본기능만 만들기. UI 최소한으로만 구현
@@ -18,13 +14,9 @@ Welcome to the DUO wiki!
 > IntelliJ
 > Gradle
 
-***
-
 ### 프로젝트 기술정의
 > H2 Memory DB
 > Spring Java Configuration
-
-***
 
 ### 프로젝트 진행방식 정의
 > 주 1회 1시간 짝코딩
